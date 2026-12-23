@@ -2,6 +2,15 @@
 
 Aplicativo mobile em **Flutter (Android)** para monitorar, diagnosticar e gerenciar o roteador 5G/Wi-Fi 6 **Technicolor MGA5331CLB** no endereço padrão `http://192.168.0.1` (configurável nas opções do app).
 
+## Download direto (APK Android)
+
+- **Celulares Android modernos (64 bits — recomendado):** [MGA-Control-v1.0.0-arm64-v8a.apk (18,9 MB)](https://github.com/smartphonemibr-bit/mga-control/raw/release-apk/MGA-Control-v1.0.0-arm64-v8a.apk)
+- **Celulares mais antigos (32 bits):** [MGA-Control-v1.0.0-armeabi-v7a.apk (16,6 MB)](https://github.com/smartphonemibr-bit/mga-control/raw/release-apk/MGA-Control-v1.0.0-armeabi-v7a.apk)
+- **Emuladores / x86_64:** [MGA-Control-v1.0.0-x86_64.apk (20,3 MB)](https://github.com/smartphonemibr-bit/mga-control/raw/release-apk/MGA-Control-v1.0.0-x86_64.apk)
+- **Checksums SHA-256:** [SHA256SUMS.txt](https://github.com/smartphonemibr-bit/mga-control/raw/release-apk/SHA256SUMS.txt)
+
+> Ao abrir o APK no Android, permita a instalação de fontes desconhecidas se solicitado.
+
 ## Funcionalidades
 
 - **Painel (Dashboard)**: Status em tempo real do gateway (`192.168.0.1`), latência HTTP, IP local do celular, contagem de dispositivos e **guia de cores do LED frontal do MGA5331**.
